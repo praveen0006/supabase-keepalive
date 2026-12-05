@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-04T17:33:10.317Z",
+  "lastRun": "2026-12-05T17:36:45.453Z",
   "totalProjects": 3,
   "healthy": 0,
   "results": [
@@ -8,9 +8,9 @@
       "url": "https://hjzvfqydisepulerkimq.supabase.co",
       "ok": false,
       "status": null,
-      "ms": 74,
+      "ms": 58,
       "error": "fetch failed",
-      "pingedAt": "2026-12-04T17:33:10.195Z",
+      "pingedAt": "2026-12-05T17:36:45.337Z",
       "resumed": false
     },
     {
@@ -18,9 +18,9 @@
       "url": "https://mjyxtgdwpbtazrajenyc.supabase.co",
       "ok": false,
       "status": null,
-      "ms": 27,
+      "ms": 20,
       "error": "fetch failed",
-      "pingedAt": "2026-12-04T17:33:10.269Z",
+      "pingedAt": "2026-12-05T17:36:45.396Z",
       "resumed": false
     },
     {
@@ -28,9 +28,9 @@
       "url": "https://vocdogagyikicffsrkhh.supabase.co",
       "ok": false,
       "status": null,
-      "ms": 19,
+      "ms": 36,
       "error": "fetch failed",
-      "pingedAt": "2026-12-04T17:33:10.297Z",
+      "pingedAt": "2026-12-05T17:36:45.416Z",
       "resumed": false
     }
   ]
